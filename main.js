@@ -1,4 +1,4 @@
-var offerButtons = Array.from(document.querySelectorAll('button[title="Add to Card"]'));
+var offerButtons = Array.from(document.querySelectorAll('button[title="add to list card"]'));
 var index;
 for (index = 0; index < offerButtons.length; ++index) {
     console.log("Clicking offer button");
